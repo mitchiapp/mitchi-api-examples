@@ -12,7 +12,7 @@ esac
 
 key=${MITCHI_REST_KEY:-}
 [[ $key =~ ^[A-Za-z0-9_-]+$ ]] || fail 'Set MITCHI_REST_KEY to a workspace REST key.'
-origin=https://publisher.mitchi.app/v1
+origin=https://api.mitchi.app/v1
 protocol='=https'
 if [[ -n ${MITCHI_TEST_PORT:-} ]]; then
   port=$MITCHI_TEST_PORT

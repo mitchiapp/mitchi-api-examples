@@ -119,7 +119,7 @@ def main(args, env):
     key = env.get("MITCHI_REST_KEY", "")
     if not matches(r"[A-Za-z0-9_-]+", key):
         raise ValueError("Set MITCHI_REST_KEY to a workspace REST key.")
-    origin = "https://publisher.mitchi.app/v1"
+    origin = "https://api.mitchi.app/v1"
     port = env.get("MITCHI_TEST_PORT")
     if port:
         if key != "fixture-key" or not matches(r"[0-9]{1,5}", port) or not 1 <= int(port) <= 65535:

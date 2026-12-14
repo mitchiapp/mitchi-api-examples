@@ -15,7 +15,7 @@ async function main(args, env) {
 
   const key = env.MITCHI_REST_KEY || '';
   if (!key || !/^[A-Za-z0-9_-]+$/.test(key)) throw new Error('Set MITCHI_REST_KEY to a workspace REST key.');
-  let origin = 'https://publisher.mitchi.app/v1';
+  let origin = 'https://api.mitchi.app/v1';
   if (env.MITCHI_TEST_PORT) {
     const port = Number(env.MITCHI_TEST_PORT);
     if (key !== 'fixture-key' || !/^[0-9]{1,5}$/.test(env.MITCHI_TEST_PORT) || port < 1 || port > 65535) {

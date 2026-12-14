@@ -1,6 +1,6 @@
 # Mitchi REST API examples
 
-Use Node.js, Python or curl to list a Mitchi workspace’s channels. An optional command creates an unpublished text draft and validates the saved revision. [API reference](https://publisher.mitchi.app/v1/docs) · [OpenAPI JSON](https://publisher.mitchi.app/v1/openapi.json)
+Use Node.js, Python or curl to list a Mitchi workspace’s channels. An optional command creates an unpublished text draft and validates the saved revision. [API reference](https://api.mitchi.app/v1/docs) · [OpenAPI JSON](https://api.mitchi.app/v1/openapi.json)
 
 ## List channels
 
